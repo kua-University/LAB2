@@ -1,2 +1,2 @@
-# LAB2
-Lab 2 Git and GitHub Assignment
+# My First Repository
+This is my first GitHub project.
